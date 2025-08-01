@@ -141,7 +141,7 @@ async def cancel(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     import os
-    TOKEN = os.getenv("8459748029:AAGSoCRHbN7rpeFULZBKlNlXSon3KLqe9fg") or "ВСТАВЬ_СЮДА_ТОКЕН"
+    TOKEN = os.getenv("8459748029:AAGSoCRHbN7rpeFULZBKlNlXSon3KLqe9fg") or "8459748029:AAGSoCRHbN7rpeFULZBKlNlXSon3KLqe9fg"
     app = ApplicationBuilder().token(TOKEN).build()
 
     conv = ConversationHandler(
